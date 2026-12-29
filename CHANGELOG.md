@@ -4,6 +4,9 @@
 
 ## [Unreleased]
 
+- Update dependencies
+- Upgrade gradle to 9.9.1
+
 ## [1.2026.1+263.1] - 2026-10-25
 
 ### Changed
