@@ -4,6 +4,9 @@
 
 ## [Unreleased]
 
+## [1.2026.1+263.2] - 2026-12-29
+
+### Changed
 - Update dependencies
 - Upgrade gradle to 9.9.1
 
@@ -94,7 +97,8 @@
   + open files in code editor
 - Compatible with version 2024.3+ (JDK21)
 
-[Unreleased]: https://github.com/winkingzhang/idea-ooxml-tools/compare/v1.2026.1+263.1...HEAD
+[Unreleased]: https://github.com/winkingzhang/idea-ooxml-tools/compare/v1.2026.1+263.2...HEAD
+[1.2026.1+263.2]: https://github.com/winkingzhang/idea-ooxml-tools/compare/v1.2026.1+263.1...v1.2026.1+263.2
 [1.2026.1+263.1]: https://github.com/winkingzhang/idea-ooxml-tools/compare/v1.2026.1+263.0...v1.2026.1+263.1
 [1.2026.1+263.0]: https://github.com/winkingzhang/idea-ooxml-tools/compare/v1.2026.1+262.0...v1.2026.1+263.0
 [1.2026.1+262.0]: https://github.com/winkingzhang/idea-ooxml-tools/compare/v1.2026.1+261.0...v1.2026.1+262.0
